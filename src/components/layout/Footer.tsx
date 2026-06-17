@@ -29,12 +29,12 @@ export default function Footer() {
             <div>
               <p style={{ fontFamily: 'var(--font-display)', fontStyle: 'italic', fontWeight: 300 }}
                 className="text-2xl text-[#F0EDE8]">
-                Shoaib Khan
+                Ahmed Sunesara
               </p>
-              <p className="label-text mt-1">3D Visualization Consultant</p>
+              <p className="label-text mt-1">Interior Designer</p>
             </div>
             <p className="body-text text-sm max-w-xs">
-              Transforming architectural concepts into photorealistic experiences for developers, architects, and designers worldwide.
+              Transforming architectural concepts into functional, modern, and luxury interior spaces.
             </p>
             {/* Pulsing availability dot */}
             <div className="flex items-center gap-2">
@@ -99,7 +99,7 @@ export default function Footer() {
 
         <div className="mt-16 pt-8 border-t border-[#1F1F1F] flex flex-col md:flex-row justify-between gap-4">
           <p className="text-[#4A4845] text-xs" style={{ fontFamily: 'var(--font-mono)' }}>
-            © {year} Shoaib Khan. All rights reserved.
+            © {year} Ahmed Sunesara. All rights reserved.
           </p>
           <p className="text-[#4A4845] text-xs" style={{ fontFamily: 'var(--font-mono)' }}>
             Mumbai, India — Available Globally

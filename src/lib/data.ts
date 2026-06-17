@@ -1,35 +1,33 @@
 export const siteConfig = {
-  name: 'Shoaib Khan',
-  title: 'Shoaib Khan — 3D Visualization Consultant',
-  description: 'Premium architectural 3D visualization and rendering services. Transforming architectural concepts into photorealistic experiences for developers, architects, and interior designers worldwide.',
-  url: 'https://shoaibkhan.studio',
-  email: 'hello@shoaibkhan.studio',
-  whatsapp: '+919876543210',
-  location: 'Mumbai, India',
+  name: 'Ahmed Sunesara',
+  title: 'Ahmed Sunesara — Interior Designer',
+  description: 'Premium interior design and architectural 3D visualization. Transforming architectural concepts into functional, modern, and luxury interior spaces.',
+  url: 'https://ahmedsunesara.studio',
+  email: 'ahmedsunesara23@gmail.com',
+  whatsapp: '+919820672146',
+  location: 'Mumbai, Maharashtra',
   available: true,
   socials: {
-    behance:    'https://behance.net/shoaibkhan',
-    artstation: 'https://artstation.com/shoaibkhan',
-    linkedin:   'https://linkedin.com/in/shoaibkhan',
+    behance:    'https://behance.net/ahmedsunesara',
+    artstation: 'https://artstation.com/ahmedsunesara',
+    linkedin:   'https://linkedin.com/in/ahmedsunesara',
   },
 }
 
 export const stats = [
-  { value: '8+',  label: 'Years Experience' },
-  { value: '120+',label: 'Projects Delivered' },
-  { value: '40+', label: 'International Clients' },
-  { value: '12',  label: 'Countries' },
+  { value: '1+',  label: 'Years Experience' },
+  { value: '50+',label: 'Working Drawings' },
+  { value: '10+', label: 'Turnkey Projects' },
+  { value: '100%',  label: 'Client Satisfaction' },
 ]
 
 export const software = [
-  { name: '3ds Max',   category: 'Modeling', logo: 'https://images.seeklogo.com/logo-png/48/1/3ds-max-logo-png_seeklogo-482396.png' },
-  { name: 'V-Ray',     category: 'Rendering', logo: 'https://vectorseek.com/wp-content/uploads/2023/12/Chaos-V-Ray-Icon-Logo-Vector.svg-.png' },
   { name: 'AutoCAD',   category: 'Technical', logo: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/autocad-icon.png' },
-  { name: 'Corona',    category: 'Rendering', logo: 'https://e7.pngegg.com/pngimages/728/184/png-clipart-rendering-render-farm-autodesk-3ds-max-arnold-computer-software-corona-3d-computer-graphics-logo-thumbnail.png' },
-  { name: 'Photoshop', category: 'Post-Production', logo: 'https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg' },
-  { name: 'Lightroom', category: 'Post-Production', logo: 'https://upload.wikimedia.org/wikipedia/commons/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg' },
+  { name: 'AutoCAD 3D',category: 'Modeling', logo: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/autocad-icon.png' },
   { name: 'SketchUp',  category: 'Modeling', logo: 'https://global.discourse-cdn.com/sketchup/original/3X/f/2/f2e7d6a306c9a1e064ca094f916ee8a63d5d5a37.jpeg' },
-  { name: 'Lumion',    category: 'Visualization', logo: 'https://i.pinimg.com/474x/88/38/f3/8838f30d7a0660f1efd757b3bdad9847.jpg' },
+  { name: 'SketchUp Layout',category: 'Technical', logo: 'https://global.discourse-cdn.com/sketchup/original/3X/f/2/f2e7d6a306c9a1e064ca094f916ee8a63d5d5a37.jpeg' },
+  { name: 'V-Ray',     category: 'Rendering', logo: 'https://vectorseek.com/wp-content/uploads/2023/12/Chaos-V-Ray-Icon-Logo-Vector.svg-.png' },
+  { name: 'Canva', category: 'Post-Production', logo: 'https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg' },
 ]
 
 export const projects = [
@@ -220,14 +218,14 @@ export const processSteps = [
 
 export const testimonials = [
   {
-    quote: 'Shoaib delivered renders that our sales team said closed deals on their own. The level of detail — from the marble texture to the afternoon light — was beyond anything we had seen from previous studios.',
+    quote: 'Ahmed delivered designs and renders that our sales team said closed deals on their own. The level of detail — from the material textures to the lighting — was beyond anything we had seen from previous designers.',
     name: 'Mohammed Al-Rashidi',
     title: 'Development Director',
     company: 'Al Rashidi Properties',
     country: 'UAE',
   },
   {
-    quote: 'What sets Shoaib apart is that he understands architecture, not just rendering software. His technical accuracy meant we could use the outputs directly in our approval submissions.',
+    quote: 'What sets Ahmed apart is that he understands architecture, not just interior design software. His technical accuracy meant we could use the outputs directly in our approval submissions.',
     name: 'Sana Mirza',
     title: 'Principal Architect',
     company: 'Studio Mirza',

@@ -5,11 +5,11 @@ import Footer from '@/components/layout/Footer'
 
 export const metadata: Metadata = {
   title: {
-    default: 'Shoaib Khan — 3D Visualization Consultant',
-    template: '%s | Shoaib Khan',
+    default: 'Ahmed Sunesara — Interior Designer',
+    template: '%s | Ahmed Sunesara',
   },
-  description: 'Premium architectural 3D visualization and rendering services. Transforming architectural concepts into photorealistic experiences for developers, architects, and interior designers worldwide.',
-  keywords: ['3D architectural visualization', 'architectural rendering', 'interior visualization', '3ds Max', 'V-Ray rendering', 'visualization consultant'],
+  description: 'Premium interior design and architectural 3D visualization. Transforming architectural concepts into functional, modern, and luxury interior spaces.',
+  keywords: ['interior design', 'architectural visualization', 'residential interior', 'commercial interior', 'Mumbai interior designer'],
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

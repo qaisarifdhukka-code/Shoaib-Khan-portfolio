@@ -58,13 +58,13 @@ export default function Navbar() {
                 )}
                 style={{ fontFamily: 'var(--font-display)', fontStyle: 'italic' }}
               >
-                Shoaib Khan
+                Ahmed Sunesara
               </span>
               <span className={clsx(
                 "label-text text-[0.6rem] mt-0.5 transition-colors duration-300",
                 isNavbarLight ? 'text-[#6B6560]' : 'text-[#8A8580]'
               )}>
-                Visualization Consultant
+                Interior Designer
               </span>
             </Link>
 
@@ -140,7 +140,7 @@ export default function Navbar() {
           </div>
         </nav>
         <div className="container-site pb-12">
-          <p className="label-text">hello@shoaibkhan.studio</p>
+          <p className="label-text">ahmedsunesara23@gmail.com</p>
         </div>
       </div>
     </>

@@ -5,7 +5,7 @@ import { FadeIn, SectionLabel, GoldLine, ArrowRight } from '@/components/ui'
 
 export const metadata: Metadata = {
   title: 'Process',
-  description: 'How Shoaib Khan works — from discovery call to final delivery.',
+  description: 'How Ahmed Sunesara works — from discovery call to final delivery.',
 }
 
 export default function ProcessPage() {

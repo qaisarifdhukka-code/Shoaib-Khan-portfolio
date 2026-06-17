@@ -6,7 +6,7 @@ import { FadeIn, SectionLabel, GoldLine, ArrowRight } from '@/components/ui'
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'Learn about Shoaib Khan — 3D visualization consultant with 8+ years experience.',
+  description: 'Learn about Ahmed Sunesara — Interior Designer with 1+ years experience.',
 }
 
 const philosophy = [
@@ -17,14 +17,12 @@ const philosophy = [
 ]
 
 const softwareWithLogos = [
-  { name: '3ds Max',   category: 'Modeling', logo: 'https://images.seeklogo.com/logo-png/48/1/3ds-max-logo-png_seeklogo-482396.png' },
-  { name: 'V-Ray',     category: 'Rendering', logo: 'https://vectorseek.com/wp-content/uploads/2023/12/Chaos-V-Ray-Icon-Logo-Vector.svg-.png' },
-  { name: 'AutoCAD',   category: 'Technical Drawing', logo: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/autocad-icon.png' },
-  { name: 'Corona',    category: 'Rendering', logo: 'https://e7.pngegg.com/pngimages/728/184/png-clipart-rendering-render-farm-autodesk-3ds-max-arnold-computer-software-corona-3d-computer-graphics-logo-thumbnail.png' },
-  { name: 'Photoshop', category: 'Post-Production', logo: 'https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg' },
-  { name: 'Lightroom', category: 'Post-Production', logo: 'https://upload.wikimedia.org/wikipedia/commons/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg' },
+  { name: 'AutoCAD',   category: 'Technical', logo: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/autocad-icon.png' },
+  { name: 'AutoCAD 3D',category: 'Modeling', logo: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/autocad-icon.png' },
   { name: 'SketchUp',  category: 'Modeling', logo: 'https://global.discourse-cdn.com/sketchup/original/3X/f/2/f2e7d6a306c9a1e064ca094f916ee8a63d5d5a37.jpeg' },
-  { name: 'Lumion',    category: 'Visualization', logo: 'https://i.pinimg.com/474x/88/38/f3/8838f30d7a0660f1efd757b3bdad9847.jpg' },
+  { name: 'SketchUp Layout',category: 'Technical', logo: 'https://global.discourse-cdn.com/sketchup/original/3X/f/2/f2e7d6a306c9a1e064ca094f916ee8a63d5d5a37.jpeg' },
+  { name: 'V-Ray',     category: 'Rendering', logo: 'https://vectorseek.com/wp-content/uploads/2023/12/Chaos-V-Ray-Icon-Logo-Vector.svg-.png' },
+  { name: 'Canva', category: 'Post-Production', logo: 'https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg' },
 ]
 
 export default function AboutPage() {
@@ -47,14 +45,14 @@ export default function AboutPage() {
                 }}
                 className="text-[#F0EDE8]"
               >
-                Shoaib<br />Khan
+                Ahmed<br />Sunesara
               </h1>
             </FadeIn>
             <FadeIn delay={200}>
               <p className="body-text text-base leading-relaxed">
-                A 3D visualization consultant based in Mumbai, India, working with architects,
-                developers, and interior designers across global markets
-                to produce photorealistic renders that perform.
+                An interior designer based in Mumbai, Maharashtra, working on residential
+                and commercial projects to deliver functional, modern, and luxury 
+                interior spaces within budget and timeline constraints.
               </p>
             </FadeIn>
           </div>
@@ -69,7 +67,7 @@ export default function AboutPage() {
               <div className="aspect-[3/4] overflow-hidden bg-[#EDE9E2]">
                 <Image
                   src="https://static.vecteezy.com/system/resources/thumbnails/067/451/117/small/avatar-simple-flat-default-user-profile-icon-gender-neutral-person-silhouette-profile-picture-symbol-user-account-dp-sign-best-for-social-media-icons-web-and-app-design-illustration-vector.jpg"
-                  alt="Shoaib Khan"
+                  alt="Ahmed Sunesara"
                   width={480}
                   height={640}
                   className="w-full h-full object-cover"
@@ -77,12 +75,12 @@ export default function AboutPage() {
               </div>
               <div className="mt-6 space-y-2">
                 <p className="text-[#1A1815] text-sm" style={{ fontFamily: 'var(--font-body)', fontWeight: 500 }}>
-                  Shoaib Khan
+                  Ahmed Sunesara
                 </p>
                 <p className="text-[#6B6560] text-xs font-light" style={{ fontFamily: 'var(--font-body)' }}>
-                  3D Visualization Consultant
+                  Interior Designer
                 </p>
-                <p className="label-text text-[0.6rem] text-[#8A7444] mt-3">Mumbai, India</p>
+                <p className="label-text text-[0.6rem] text-[#8A7444] mt-3">Mumbai, Maharashtra</p>
                 <Link
                   href="/contact"
                   className="mt-4 inline-flex items-center gap-2 text-[#8A7444] text-xs tracking-widest uppercase hover:text-[#C4A962] transition-colors"
@@ -97,10 +95,10 @@ export default function AboutPage() {
               <SectionLabel label="The Story" light />
               <GoldLine />
               <div className="space-y-6 font-light text-[#6B6560] leading-relaxed" style={{ fontFamily: 'var(--font-body)' }}>
-                <p>I started rendering architecture at a time when the industry was still debating whether 3D visualization was a luxury or a necessity. Eight years later, it is how projects are sold, approved, and funded.</p>
-                <p>My background is in technical drafting and CAD — which means I came to visualization from the architectural process, not from the arts. That origin shapes how I work: I read drawings the way an architect does.</p>
-                <p>Over the years, I have worked on residential complexes in London, commercial towers in Singapore, boutique hotels in Dubai, and mixed-use developments across India and Europe. Each market has its own visual language.</p>
-                <p>What I offer is not just rendering. It is the translation of an architectural idea into a visual argument — one that persuades, informs, and performs.</p>
+                <p>I started my journey as an interior designer focused on precision and conceptual clarity. Detail-oriented and creative, I have 1+ years of experience across residential and commercial interior projects.</p>
+                <p>My background is rooted in technical drafting and functional space planning. From 2D working drawings to full 3D models, I bring concepts to life to help clients visualise designs before execution.</p>
+                <p>Over my time at The Hive Makers, I have managed multiple interior project sites simultaneously, supervising labour teams and coordinating with vendors to maintain quality and timelines.</p>
+                <p>What I offer is a holistic approach — balancing functionality, modern luxury aesthetics, and cost efficiency without compromising design quality from concept to final handover.</p>
               </div>
             </FadeIn>
           </div>
@@ -226,19 +224,19 @@ export default function AboutPage() {
             <div className="mt-8 space-y-0">
               {[
                 {
-                  year: '2014 – 2018',
-                  title: 'Bachelor of Architecture',
-                  sub: 'School of Architecture & Planning',
+                  year: '2022 – 2024',
+                  title: 'Bachelor of Vocation (B.Voc) – Interior Design',
+                  sub: 'Aditya College of Architecture, India',
                 },
                 {
-                  year: '2019',
-                  title: 'Advanced V-Ray for 3ds Max',
-                  sub: 'Chaos Group Certified Training',
+                  year: '2020 – 2022',
+                  title: 'Higher Secondary Certificate (HSC)',
+                  sub: 'Versova Welfare College of Commerce',
                 },
                 {
-                  year: '2021',
-                  title: 'Architectural Visualization Masterclass',
-                  sub: 'The Boundary — Online Program',
+                  year: '2019 – 2020',
+                  title: 'Secondary School Certificate (SSC)',
+                  sub: 'Children Welfare Centre High School',
                 },
               ].map((ed) => (
                 <div
